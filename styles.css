@@ -44,6 +44,7 @@ a:hover { color: var(--green); text-decoration: underline; text-underline-offset
 
 .dim { color: var(--muted); }
 .green { color: var(--green); }
+.amber { color: var(--amber); }
 .u { color: var(--green); }
 .h { color: var(--cyan); }
 
@@ -205,6 +206,40 @@ main { padding: 2.5rem 0 1rem; }
 .output { padding-left: 0.2rem; }
 .output p { margin: 0 0 1rem; color: #c3d2c7; }
 .output p:last-child { margin-bottom: 0; }
+
+/* Experience */
+.exp-list { display: grid; gap: 1.1rem; }
+
+.exp {
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--green);
+  border-radius: 8px;
+  background: var(--panel);
+  padding: 1.15rem 1.25rem 1.2rem;
+}
+
+.exp-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.6rem;
+}
+
+.exp h3 { font-size: 1rem; font-weight: 700; margin: 0; color: #f2f7f3; }
+.exp-when { font-size: 0.78rem; color: var(--muted); white-space: nowrap; }
+.exp p { margin: 0 0 0.9rem; color: #c3d2c7; font-size: 0.92rem; }
+
+.tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.tags li {
+  font-size: 0.74rem;
+  padding: 0.12rem 0.55rem;
+  border-radius: 4px;
+  border: 1px solid var(--border-strong);
+  background: var(--panel-2);
+  color: var(--muted);
+}
 
 /* Blog listing */
 .listing { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
