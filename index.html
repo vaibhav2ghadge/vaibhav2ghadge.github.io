@@ -3,93 +3,124 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vaibhav Ghadge</title>
+  <title>Vaibhav Ghadge — ~/</title>
   <meta name="description" content="Personal site of Vaibhav Ghadge — software engineer interested in concurrency, distributed systems and building customer-facing scalable products." />
   <meta name="author" content="Vaibhav Ghadge" />
-  <meta name="theme-color" content="#fafafa" />
+  <meta name="theme-color" content="#0a0f0d" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Vaibhav Ghadge" />
+  <meta property="og:title" content="Vaibhav Ghadge — Software Engineer" />
   <meta property="og:description" content="Software engineer interested in concurrency, distributed systems and building customer-facing scalable products." />
   <meta property="og:url" content="https://vaibhav2ghadge.github.io/" />
   <meta property="og:image" content="https://vaibhav2ghadge.github.io/assets/vaibhav.png" />
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scanlines" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a href="index.html" class="site-title">Vaibhav Ghadge</a>
+      <a href="index.html" class="prompt-title"><span class="u">vaibhav</span><span class="dim">@</span><span class="h">ghadge</span><span class="dim">:~$</span></a>
       <nav aria-label="Primary">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="blog/index.html">Blog</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html" aria-current="page">~/home</a>
+        <a href="blog/index.html">~/blog</a>
+        <a href="#about">~/about</a>
+        <a href="#contact">~/contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main" class="wrap">
-    <section class="intro">
-      <img class="avatar" src="assets/vaibhav.png" alt="Vaibhav Ghadge" width="120" height="120" />
-      <div>
-        <h1>Hi, I'm Vaibhav.</h1>
-        <p class="lead">
-          Software engineer interested in concurrency, distributed systems and building
-          customer-facing scalable products.
+    <!-- Hero terminal -->
+    <section class="hero">
+      <div class="term">
+        <div class="term-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="term-title">vaibhav@ghadge: ~</span>
+        </div>
+        <div class="term-body">
+          <p><span class="ps1">vaibhav@ghadge</span><span class="dim">:</span><span class="path">~</span><span class="dim">$</span> <span class="cmd">whoami</span></p>
+          <p class="out big">Vaibhav Ghadge</p>
+
+          <p><span class="ps1">vaibhav@ghadge</span><span class="dim">:</span><span class="path">~</span><span class="dim">$</span> <span class="cmd">cat about.txt</span></p>
+          <p class="out">
+            Software engineer interested in <span class="green">concurrency</span>,
+            <span class="green">distributed systems</span> and building
+            customer-facing scalable products.
+          </p>
+
+          <p><span class="ps1">vaibhav@ghadge</span><span class="dim">:</span><span class="path">~</span><span class="dim">$</span> <span class="cmd">ls</span></p>
+          <p class="out files">
+            <a href="#about">about.txt</a>
+            <a href="blog/index.html">blog/</a>
+            <a href="#contact">contact.txt</a>
+          </p>
+
+          <p><span class="ps1">vaibhav@ghadge</span><span class="dim">:</span><span class="path">~</span><span class="dim">$</span> <span class="cursor" aria-hidden="true"></span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="block">
+      <h2><span class="dim">$</span> cat about.txt</h2>
+      <div class="output">
+        <p>
+          I'm a software engineer who enjoys the parts of the craft where correctness under load matters —
+          concurrency, distributed systems, and the quiet plumbing that makes a product feel fast and reliable.
         </p>
-        <p class="muted">Based in India.</p>
+        <p>
+          Most of my day-to-day work is backend engineering, mainly in Go. I like designing systems, writing
+          the code, and staying close to the people who use what I build.
+        </p>
+        <p>
+          Outside of work I write here about things I'm learning, and I tinker with small side projects to
+          explore new ideas.
+        </p>
       </div>
     </section>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>
-        I'm a software engineer who enjoys the parts of the craft where correctness under load matters —
-        concurrency, distributed systems, and the quiet plumbing that makes a product feel fast and reliable.
-      </p>
-      <p>
-        Most of my day-to-day work is backend engineering, mainly in Go. I like designing systems, writing
-        the code, and staying close to the people who use what I build.
-      </p>
-      <p>
-        Outside of work I write here about things I'm learning, and I tinker with small side projects to
-        explore new ideas.
-      </p>
-    </section>
-
-    <section id="blog">
-      <div class="section-head">
-        <h2>Blog</h2>
-        <a href="blog/index.html" class="more">All posts →</a>
+    <!-- Blog -->
+    <section id="blog" class="block">
+      <div class="block-head">
+        <h2><span class="dim">$</span> ls -la blog/</h2>
+        <a href="blog/index.html" class="more">cd blog/ →</a>
       </div>
-      <ul class="post-list">
+      <ul class="listing">
         <li>
           <a href="blog/hello-world.html">
-            <span class="post-title">Hello, world</span>
-            <span class="post-date">Dec 25, 2026</span>
+            <span class="perm">-rw-r--r--</span>
+            <span class="size">1.2K</span>
+            <span class="date">Dec 25 2026</span>
+            <span class="name">hello-world.md</span>
           </a>
         </li>
       </ul>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Want to say hi or talk shop? The best ways to reach me:</p>
-      <ul class="links">
-        <li><a href="mailto:23617177+vaibhav2ghadge@users.noreply.github.com">Email</a></li>
-        <li><a href="https://github.com/vaibhav2ghadge" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/vaibhav2ghadge/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-      </ul>
+    <!-- Contact -->
+    <section id="contact" class="block">
+      <h2><span class="dim">$</span> cat contact.txt</h2>
+      <div class="output">
+        <p>Want to say hi or talk shop? The best ways to reach me:</p>
+        <ul class="links">
+          <li><span class="dim">email    →</span> <a href="mailto:23617177+vaibhav2ghadge@users.noreply.github.com">23617177+vaibhav2ghadge@users.noreply.github.com</a></li>
+          <li><span class="dim">github   →</span> <a href="https://github.com/vaibhav2ghadge" target="_blank" rel="noopener noreferrer">github.com/vaibhav2ghadge</a></li>
+          <li><span class="dim">linkedin →</span> <a href="https://www.linkedin.com/in/vaibhav2ghadge/" target="_blank" rel="noopener noreferrer">linkedin.com/in/vaibhav2ghadge</a></li>
+        </ul>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>© <span id="year">2026</span> Vaibhav Ghadge</p>
+      <p><span class="dim">vaibhav@ghadge:~$</span> echo "© <span id="year">2026</span> Vaibhav Ghadge"</p>
     </div>
   </footer>
 

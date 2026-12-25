@@ -5,29 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hello, world — Vaibhav Ghadge</title>
   <meta name="description" content="Starting a small corner of the internet to write about software and systems." />
-  <meta name="theme-color" content="#fafafa" />
+  <meta name="theme-color" content="#0a0f0d" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scanlines" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a href="../index.html" class="site-title">Vaibhav Ghadge</a>
+      <a href="../index.html" class="prompt-title"><span class="u">vaibhav</span><span class="dim">@</span><span class="h">ghadge</span><span class="dim">:~$</span></a>
       <nav aria-label="Primary">
-        <a href="../index.html">Home</a>
-        <a href="index.html" aria-current="page">Blog</a>
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#contact">Contact</a>
+        <a href="../index.html">~/home</a>
+        <a href="index.html" aria-current="page">~/blog</a>
+        <a href="../index.html#about">~/about</a>
+        <a href="../index.html#contact">~/contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main" class="wrap">
     <article class="post">
-      <a class="back" href="index.html">← All posts</a>
-      <p class="post-meta">Dec 25, 2026</p>
+      <a class="back" href="index.html">← cd ..</a>
+      <p class="post-meta"><span class="dim">$</span> cat ~/blog/hello-world.md <span class="dim">·</span> Dec 25, 2026</p>
       <h1>Hello, world</h1>
 
       <p>
@@ -47,7 +51,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>© <span id="year">2026</span> Vaibhav Ghadge</p>
+      <p><span class="dim">vaibhav@ghadge:~$</span> echo "© <span id="year">2026</span> Vaibhav Ghadge"</p>
     </div>
   </footer>
 
