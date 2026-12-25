@@ -6,12 +6,16 @@ Live at: https://vaibhav2ghadge.github.io/
 
 ## Structure
 
-- `index.html` — the whole page (hero, about, experience, work, open source, contact)
+- `index.html` — home page (intro, about, latest posts, contact)
+- `blog/index.html` — list of all posts
+- `blog/<slug>.html` — individual posts
 - `styles.css` — styling
-- `script.js` — mobile nav, scroll reveal, active nav link
-- `assets/` — portrait, app screenshots, favicon
+- `script.js` — footer year
+- `assets/` — portrait and favicon
 - `.nojekyll` — tells GitHub Pages to serve files as-is
 
-## Editing
+## Adding a post
 
-Edit `index.html` for content and `styles.css` for look and feel. Commit and push to `main`; GitHub Pages redeploys automatically.
+1. Copy `blog/hello-world.html` to `blog/<slug>.html` and edit the title, date and content.
+2. Add an entry to the list in `blog/index.html` and to the latest-posts list in `index.html`.
+3. Commit and push to `main`; GitHub Pages redeploys automatically.
