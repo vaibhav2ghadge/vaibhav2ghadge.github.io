@@ -1,6 +1,6 @@
 # vaibhav2ghadge.github.io
 
-Personal site of Vaibhav Ghadge — plain HTML, CSS and JavaScript with a terminal / developer theme, served with GitHub Pages.
+Personal site of Vaibhav Ghadge — plain HTML, CSS and JavaScript with a clean, readable theme, served with GitHub Pages.
 
 Live at: https://vaibhav2ghadge.github.io/
 
